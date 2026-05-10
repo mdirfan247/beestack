@@ -76,7 +76,7 @@ function MyApp() {
 
 
 
-        <Routes>
+        {/* <Routes>
             <Route path='/admin' element={
               <AdminCheck>
                    <AdminLayout/>
@@ -89,7 +89,7 @@ function MyApp() {
                 <Route path='add-blogs' element={<AddBlogs/>} />
           </Route>
         </Routes>
- 
+  */}
       </BrowserRouter>
 
 
