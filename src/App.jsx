@@ -17,15 +17,9 @@ import Projects from './component/pages/Projects'
 import BlogDetails from './component/pages/blog-details'
  
 import PublicLayout from './component/Include/PublicLayout'
-import AdminLayout from './admin/include/AdminLayout'
-import AdminIndex from './admin'
-import BlogList from './admin/BlogList'
-import EditBlog from './admin/EditBlog'
-import AddBlogs from './admin/AddBlogs'
+ 
 import ScrollToTop from './ScrollToTop'
-import AdminRoute from './admin/include/AdminCheck'
-import Login from './admin/Login'
-import AdminCheck from './admin/include/AdminCheck'
+ 
 import WebDevelopmentPage from './component/pages/WebDevelopment'
  
  
@@ -67,7 +61,7 @@ function MyApp() {
               <Route path={'/blogs'} element={<BlogsPage />} />
               <Route path={'blog-details/:slug'} element={<BlogDetails/>}/>
               <Route path={'/contact-us'} element={<ContactPage />} />
-              <Route path={'/login'} element={<Login />} />
+              {/* <Route path={'/login'} element={<Login />} /> */}
           </Route>
 
 
@@ -76,20 +70,7 @@ function MyApp() {
 
 
 
-        {/* <Routes>
-            <Route path='/admin' element={
-              <AdminCheck>
-                   <AdminLayout/>
-              </AdminCheck>
-              
-              }>
-                <Route index  element={<AdminIndex/>} />
-                <Route path='blog-list'  element={<BlogList/>} />
-                <Route path='edit-blog/:slug' element={<EditBlog/>} />
-                <Route path='add-blogs' element={<AddBlogs/>} />
-          </Route>
-        </Routes>
-  */}
+        
       </BrowserRouter>
 
 
