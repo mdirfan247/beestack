@@ -1,0 +1,13 @@
+ .active{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: 700;
+
+ }
+ a{
+    text-decoration: none;
+
+ }
+ .top_bg{
+    background-color: rgb(234, 234, 234);
+ }
